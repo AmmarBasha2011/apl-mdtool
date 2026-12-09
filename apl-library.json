@@ -1,20 +1,20 @@
 {
-  "name": "mdtool",
-  "package": "mdtool",
-  "version": "1.0.0",
-  "title": "مكتبة mdtool — مكتبة mdtool للغة APL للغة APL",
-  "description": "مكتبة mdtool للغة APL. كلمات عربية للغة APL تلف حزمة mdtool.",
-  "entry": "mdtool_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mdtool"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mdtool"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mdtool"
+ "name": "mdtool",
+ "package": "mdtool",
+ "version": "1.0.0",
+ "title": "مكتبة mdtool للغة APL",
+ "description": "مكتبة mdtool للغة APL. كلمات عربية للغة APL تلف حزمة mdtool.",
+ "entry": "mdtool_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mdtool"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mdtool"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mdtool"
 }
