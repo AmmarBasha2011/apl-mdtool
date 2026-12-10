@@ -3,7 +3,7 @@
  "package": "mdtool",
  "version": "1.0.0",
  "title": "مكتبة mdtool للغة APL",
- "description": "مكتبة mdtool للغة APL. كلمات عربية للغة APL تلف حزمة mdtool.",
+ "description": "أدوات المحاكاة الجزيئية وحسابات DFT بأسماء عربية: أنواع الخلايا ونطاقات الإطارات.",
  "entry": "mdtool_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
